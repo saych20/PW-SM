@@ -1,0 +1,15 @@
+body {
+    background: linear-gradient(120deg, #e0eafc, #cfdef3);
+    font-family: 'Montserrat', Arial;
+}
+
+.card {
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.09);
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-top: 25px;
+}

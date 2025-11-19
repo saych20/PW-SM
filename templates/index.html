@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+</div>
+
+
+<div class="col-md-4">
+<label class="form-label">Fecha evaluación</label>
+<input id="fecha_evaluacion" type="date" class="form-control" required>
+</div>
+
+
+<div class="col-md-4">
+<label class="form-label">Nombre evaluador</label>
+<input id="nombre_evaluador" class="form-control" required>
+</div>
+
+
+<div class="col-md-4">
+<label class="form-label">Perfil profesional</label>
+<input id="perfil_evaluador" class="form-control" required>
+</div>
+
+
+</div>
+</form>
+</div>
+</div>
+
+
+<!-- Cuestionario -->
+<div class="card mb-4">
+<div class="card-header">Cuestionario de Ansiedad (Escala de Zung)</div>
+<div class="card-body">
+<form id="zungForm">
+<div id="questions"></div>
+<div class="d-flex justify-content-center mt-3">
+<button class="btn btn-primary btn-lg" type="submit">Enviar Resultados</button>
+</div>
+</form>
+
+
+<div id="alertPlaceholder" class="mt-3"></div>
+</div>
+</div>
+
+
+</div>
+
+
+<!-- Modal Resultado -->
+<div class="modal fade" id="resultadoModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-primary text-white">
+<h5 class="modal-title">Resultado</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body" id="modalBody"></div>
+<div class="modal-footer">
+<button id="cancelSave" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+<button id="confirmSave" class="btn btn-success">Guardar</button>
+</div>
+</div>
+</div>
+</div>
+
+
+</body>
+</html>
